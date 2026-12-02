@@ -448,14 +448,14 @@ python main.py gap discover "<tool_hint>"            # 도구 발견 실행
 
 ## 11. 파일별 상세 카탈로그 (자동 생성)
 
-> 자동 생성 시각: 2026-03-03T18:13:29
+> 자동 생성 시각: 2026-12-02T04:52:13
 > Python 파일: 52개 | 함수: 495개 | 클래스: 111개 | 총 라인: 18744줄
 
 ### ./
 
 #### `OMO_COMPARISON.md` (361줄, 18,415B)
 
-#### `PROJECT_ANALYSIS.md` (2172줄, 126,131B)
+#### `PROJECT_ANALYSIS.md` (2185줄, 127,507B)
 
 #### `main.py` (2686줄, 117,327B)
 
@@ -643,10 +643,6 @@ python main.py gap discover "<tool_hint>"            # 도구 발견 실행
 **class `ValidationResult`** (line 24)
 
 의존성: `dataclasses`, `json`, `pathlib`, `project_tracker`, `re`, `subprocess`, `sys`, `typing`
-
-### history/
-
-#### `conversations.db` (?줄, 946,176B)
 
 ### mcp_modules/
 
